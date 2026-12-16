@@ -1,0 +1,14 @@
+{
+  "dry_run": true,
+  "valid": true,
+  "quote": {
+    "pool": "api_dollar",
+    "credits": 120,
+    "usd": "1.20",
+    "basis": "estimate",
+    "breakdown": [{ "item": "ai_video", "seconds": 30.0, "credits": 120 }],
+    "available": 20.0,
+    "sufficient": true,
+    "why": "About 30 s of AI video. The plan's quote (GET /videos/{task_id}/quote) is the exact number."
+  }
+}

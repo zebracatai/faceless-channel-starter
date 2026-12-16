@@ -1,0 +1,9 @@
+# One video topic per line. Each day the daily job takes the next one; after the last it starts again at the top.
+# Lines that start with # are skipped. Write each topic the way you would brief a video editor.
+Why octopuses have three hearts and blue blood
+The real reason the Leaning Tower of Pisa never fell
+How honeybees agree on a new home
+What happened to the lost Roman Ninth Legion
+Why the ocean is salty but rivers are not
+The forgotten inventor behind the first traffic light
+How tardigrades survive in outer space
