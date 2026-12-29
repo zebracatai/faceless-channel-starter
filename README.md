@@ -48,7 +48,7 @@ Without `?dry_run=1` the same request runs today's job, exactly as the cron does
 | `VIDEO_SECONDS` | `30` | Length of each video in seconds, from 5 to 600. |
 | `VIDEO_ASPECT` | `vertical` | `vertical` (9:16), `horizontal` (16:9) or `square`. |
 | `VIDEO_LANGUAGE` | empty | Language of the voice-over, by name, such as `spanish`. Empty: the language of your topic. |
-| `MEDIA_TYPE` | empty | Kind of footage, such as `ai_video`, `ai_image_video`, `stock` or `motion_graphics`. Empty: Zebracat picks one. |
+| `MEDIA_TYPE` | empty | Kind of footage, such as `ai_video`, `stock` or `motion_graphics`. Empty: Zebracat picks one. |
 
 Change them in Vercel under **Project > Settings > Environment Variables**, then redeploy.
 
