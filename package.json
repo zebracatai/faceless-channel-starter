@@ -1,6 +1,6 @@
 {
   "name": "faceless-channel-starter",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Make one faceless short video a day from a topic list with the Zebracat AI video API, on Vercel",
   "license": "MIT",
