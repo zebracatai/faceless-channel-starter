@@ -22,6 +22,10 @@ API reference: [docs.zebracat.ai](https://docs.zebracat.ai)
 
 The job runs every day at 14:00 UTC. To change the time, edit the `schedule` in `vercel.json` (cron syntax, UTC). The Vercel Hobby plan runs cron jobs at most once a day.
 
+## Sign in
+
+The app signs in with an API key only, `ZEBRACAT_API_KEY`: the daily job runs on a server, where nobody is there to sign in in a browser. The key spends your API dollar balance, not your plan's credits.
+
 ## Run it once by hand
 
 Ask for an estimate. This creates nothing and costs nothing:
